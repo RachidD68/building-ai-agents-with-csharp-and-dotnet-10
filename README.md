@@ -6,6 +6,8 @@
 
 <p align="center"><strong>From First Agent to Reliable Production Systems with Microsoft Agent Framework</strong></p>
 
+<p align="center"><strong>📖 <a href="https://leanpub.com/buildingAIAgentsWithCSandNet10">Get the book on Leanpub</a></strong></p>
+
 <p align="center"><sub>Companion code, errata and reader feedback for the second edition, by Rachid Dahir. The first edition's code is under the tag <code>v1.1.0-maf-1.28.0</code> (see <a href="#first-edition">First edition</a>).</sub></p>
 
 ---
@@ -316,7 +318,7 @@ For questions about the companion code or suggestions, use [the Issues tab](http
 ## License
 
 - The **companion code** in this repository is released under the [MIT License](./LICENSE).
-- The **book** is sold separately on Leanpub; the copyright page is inside the book.
+- The **book** is sold separately, [available on Leanpub](https://leanpub.com/buildingAIAgentsWithCSandNet10); the copyright page is inside the book.
 
 ---
 
