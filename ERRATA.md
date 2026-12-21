@@ -12,8 +12,7 @@ that is unsafe to follow. **B**: anything else worth correcting in the next upda
 
 | Section | Page | Severity | Correction | Fixed in |
 |---|---|---|---|---|
-
-No errata yet.
+| Companion code (Chapters 9, 17 and 18; Contoso v6 and v7) | n/a | A | From 10 December 2026, `dotnet restore` fails with `NU1903` in 14 projects: `Microsoft.Bcl.Cryptography` 10.0.2, which `Microsoft.AspNetCore.Authentication.JwtBearer` pulls in, has a known high severity vulnerability ([GHSA-jhxf-6qff-p2jg](https://github.com/advisories/GHSA-jhxf-6qff-p2jg)). The fix pins `Microsoft.Bcl.Cryptography` 10.0.16 in `Directory.Packages.props` and references it from each project that references JwtBearer. The book's text and listings are unchanged. | v2.0.1-maf-1.28.0 |
 
 ## First edition
 

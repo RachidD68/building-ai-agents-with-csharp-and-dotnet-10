@@ -78,6 +78,9 @@
     <PackageVersion Include="Microsoft.Bcl.Memory" Version="10.0.9" />
     <!-- Microsoft.Identity.Web 4.x pulls System.Security.Cryptography.Pkcs 10.0.7-10.0.10 (GHSA-846f-f764-76mx, GHSA-2fmv-rv2c-59x7). -->
     <PackageVersion Include="System.Security.Cryptography.Pkcs" Version="10.0.13" />
+    <!-- JwtBearer 10.0.x pulls Microsoft.IdentityModel.Tokens 8.19.2, which pulls Microsoft.Bcl.Cryptography 10.0.2
+         (GHSA-jhxf-6qff-p2jg, fixed in 10.0.16). Each project that references JwtBearer references this too. -->
+    <PackageVersion Include="Microsoft.Bcl.Cryptography" Version="10.0.16" />
     <!-- Not resolved by any project: no packages.lock.json contains these three. The Aspire AppHost, which
          pulls them in, opts out of central versions and pins its own (HealthChecks 10.0.14, MessagePack 3.1.12,
          Grpc.Tools 2.83.0). -->
